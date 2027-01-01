@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+*.zip
+vendor/jasonifier/base/
+vendor/jasonifier/work/

@@ -1,0 +1,10 @@
+*.cmd text eol=crlf
+*.py text eol=lf
+*.md text eol=lf
+*.bin binary
+*.dll binary
+*.jsnf binary
+*.lsnf binary
+*.npy binary
+*.npz binary
+vendor/** -text
